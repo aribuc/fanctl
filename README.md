@@ -66,7 +66,7 @@ show up, your board needs a driver. For MSI boards with a Nuvoton NCT6687D, that
 **2. Build and install.**
 
 ```bash
-git clone https://github.com/craftking3665/fanctl.git
+git clone https://github.com/aribuc/fanctl.git
 cd fanctl
 ./install.sh
 ```
