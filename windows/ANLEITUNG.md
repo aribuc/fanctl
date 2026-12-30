@@ -1,7 +1,7 @@
 # Lüfter (fanctl für Windows)
 
 Regelt CPU-, Gehäuse- und Grafikkartenlüfter nach Temperatur. Umsetzung von
-[craftking3665/fanctl](https://github.com/aribuc/fanctl) (Linux) für Windows, eingestellt auf
+[aribuc/fanctl](https://github.com/aribuc/fanctl) (Linux) für Windows, eingestellt auf
 einen PC mit MSI H510M-A PRO, i9-10900F und RTX 2060.
 
 ## Benutzen
