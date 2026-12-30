@@ -3,7 +3,7 @@ name = "fanctl"
 version = "0.1.0"
 license = "MIT"
 description = "Zero-dependency fan control daemon with profiles, automation and a KDE Plasma widget"
-repository = "https://github.com/craftking3665/fanctl"
+repository = "https://github.com/aribuc/fanctl"
 edition = "2021"
 
 # No dependencies on purpose: sysfs via pread, NVML via dlopen, own mini TOML parser.
